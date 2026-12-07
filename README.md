@@ -6,6 +6,7 @@ My personal skills for [Claude Code](https://code.claude.com/docs/en/slash-comma
 
 | Skill | What it does |
 | --- | --- |
+| [`3sentences`](./3sentences) | Teach or explain a concept three sentences at a time, grading your response with an honest understanding percentage before advancing. Run `/3sentences <topic>` in Claude Code or `$3sentences <topic>` in Codex. |
 | [`away`](./away) | Autonomous OpenSpec apply while you're out: vertical slices, e2e-verified per slice, decisions logged instead of questions, return notes when you're back. Run `/away <change>` in Claude Code or `$away <change>` in Codex. |
 | [`extract-pr`](./extract-pr) | Move this chat session's changes onto a fresh branch and open a PR — without committing to or switching the current branch. Figures out the session's files itself and extracts only its own hunks when parallel agents touched the same files. Run `/extract-pr` in Claude Code or `$extract-pr` in Codex. |
 | [`create-verification-skill`](./create-verification-skill) | Generate a project-local `verify-<app>` skill that launches the real app, drives features the way a user does, and captures evidence, plus a per-feature map of how to reach and prove each one. Run `/create-verification-skill` or `$create-verification-skill`. |
